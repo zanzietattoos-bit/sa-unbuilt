@@ -1,0 +1,587 @@
+{
+ "slug": "unbuilt",
+ "artist": "Artist TBC",
+ "album": "UNBUILT",
+ "subtitle": "Multiple takes",
+ "year": 2026,
+ "cover": "artwork/cover.jpg",
+ "total_duration": 1822.3,
+ "track_count": 9,
+ "explicit": false,
+ "status": "COMPLETE (machine-picked from multiple takes; audio unauditioned by a human)",
+ "description": "Nine tracks, each with two or more takes, from the Master Brief v2 album UNBUILT (private links logged 14 November 2026). Tracks 04 and 08 are instrumentals. This is not a Fare Evaders album. AI-assisted music; music and vocals generated with Suno.",
+ "released": null,
+ "selection_summary": "None of the twenty-seven clips is liked in Suno. Each track was picked by measurement across all of its takes: no clipping first, then the cleaner ending, then the quieter non-digital ending (ties keep the earlier label, A before B before P before X1). On track 01 the preferred take P was not used: Machine pick: take X1, because the preferred take (P, the FINAL join) ends on a bed at about -20 dB and is cut off, so it was not preferred. Take X1 was then picked because its ending is cleaner: it ends quietly (last 250 ms at about -69 dB, not cut off), while take P ends on a bed at about -20 dB and is cut off; take X4 ends on a bed at about -20 dB and is cut off. All remaining endings are of the same kind, and this one is quieter (last 250 ms at -69 dB versus -38 dB on take X2; -35 dB on take X3). Takes P, X2, X3 and X4 are the alternates. On track 06 the preferred take P was not used: Machine pick: take X2, because the preferred take (P, the FINAL join) ends on a bed at about -19 dB and is cut off, so it was not preferred. Take X2 was then picked because its ending is cleaner: it ends quietly (last 250 ms at about -82 dB, not cut off), while take P ends on a bed at about -19 dB and is cut off; take X3 ends on a bed at about -20 dB and then cuts to digital silence. All remaining endings are of the same kind, and this one is quieter (last 250 ms at -82 dB versus -39 dB on take X1). Takes P, X1 and X3 are the alternates. On track 09 the preferred take P (the FINAL join) does not clip and does not end cut off on a bed, so it was preferred. The other takes are offered as alternates. Take 1 is A and take 2 is B; extra alternates are labelled X1, X2 and so on. Tracks 04 and 08 are instrumentals. The song-page titles match the queue. Durations were checked against the listed M:SS values (see the production log). The notes below are what the measurements found; a flag is a reason for a human to listen, not a verdict.",
+ "links": {},
+ "credits": {
+  "band": "Artist: not recorded as a performer name anywhere locally (the ledger lists it as Master Brief v2, not Fare Evaders), so it is shown as TBC. This is not a Fare Evaders album.",
+  "producer_writer": "Producer: TBC. No producer credit is recorded in any local file. Master Brief v2 states that Claude wrote these lyrics.",
+  "voice_and_music": "Generated with Suno (Studio multitrack mixdowns of the original clips), using a private album persona named Unbuilt Inventor Narrator on tracks 03, 06, 07 and 09 and their extensions. Tracks 04 and 08 have no persona. No human vocalist or live band.",
+  "artwork": "No artwork for this album exists locally. The cover is a labelled placeholder drawn for the archive (the title UNBUILT in warm type on a dark charcoal field above a thin rule); it is not official artwork.",
+  "lyrics": "Lyrics are held locally from Master Brief v2 (the UNBUILT section). They are shown unchanged in the player. That brief says Claude wrote these lyrics. Tracks 04 and 08 have bracket-only lyric sheets, with no words to sing."
+ },
+ "audio_note": "MP3 320 kbps 48 kHz, mastered here from Suno Studio Multitrack mixdowns (WAV 48 kHz 32-bit float, kept untouched) to about -11.5 LUFS with a look-ahead peak limiter; true peak at or below -1.0 dBTP on the MP3s.",
+ "alternates": "Each track offers its other take or takes as alternates.",
+ "tracks": [
+  {
+   "n": 1,
+   "title": "Mains Hum",
+   "src": "audio/01-mains-hum.mp3",
+   "download": "audio/01-mains-hum.mp3",
+   "duration": 178.44,
+   "note": "Machine pick, take X1 of P/X1/X2/X3/X4",
+   "lyrics_file": "lyrics/01.txt",
+   "suno_id": "14c739a3-b33a-4817-af09-eba407583d28",
+   "suno_url": "https://suno.com/song/14c739a3-b33a-4817-af09-eba407583d28",
+   "selection": "Machine pick: take X1, because the preferred take (P, the FINAL join) ends on a bed at about -20 dB and is cut off, so it was not preferred. Take X1 was then picked because its ending is cleaner: it ends quietly (last 250 ms at about -69 dB, not cut off), while take P ends on a bed at about -20 dB and is cut off; take X4 ends on a bed at about -20 dB and is cut off. All remaining endings are of the same kind, and this one is quieter (last 250 ms at -69 dB versus -38 dB on take X2; -35 dB on take X3). Takes P, X2, X3 and X4 are the alternates.",
+   "selection_rule": "machine pick",
+   "winner_take": "X1",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (P)",
+     "src": "audio/alt/01-mains-hum-take-p.mp3",
+     "duration": 445.58,
+     "suno_id": "07c99376-6ee8-458b-b1ec-59defc1c1a8e",
+     "suno_url": "https://suno.com/song/07c99376-6ee8-458b-b1ec-59defc1c1a8e",
+     "description": "another take of the same song; ends on a bed at about -20 dB and is cut off",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.3
+    },
+    {
+     "label": "Other take (X2)",
+     "src": "audio/alt/01-mains-hum-take-x2.mp3",
+     "duration": 189.53,
+     "suno_id": "4e51c918-1798-400a-9f3d-76d4862a93b4",
+     "suno_url": "https://suno.com/song/4e51c918-1798-400a-9f3d-76d4862a93b4",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -38 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.3
+    },
+    {
+     "label": "Other take (X3)",
+     "src": "audio/alt/01-mains-hum-take-x3.mp3",
+     "duration": 213.6,
+     "suno_id": "6f8d2c86-4898-4363-b926-3be8a995eea3",
+     "suno_url": "https://suno.com/song/6f8d2c86-4898-4363-b926-3be8a995eea3",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -35 dB, not cut off)",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.2
+    },
+    {
+     "label": "Other take (X4)",
+     "src": "audio/alt/01-mains-hum-take-x4.mp3",
+     "duration": 240.26,
+     "suno_id": "ba0fa08b-17e3-4b34-82c9-cbd312e3d854",
+     "suno_url": "https://suno.com/song/ba0fa08b-17e3-4b34-82c9-cbd312e3d854",
+     "description": "another take of the same song; ends on a bed at about -20 dB and is cut off",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.4
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324961,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.3,
+    "lra": 7.9,
+    "source_lufs": -16.4,
+    "source_true_peak_dbtp": -2.3,
+    "gain_db": 5.4,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -68.80000305175781,
+    "last_20ms_rms_db": -63.400001525878906,
+    "body_db": -20.899999618530273,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 2,
+   "title": "Rotating Field",
+   "src": "audio/02-rotating-field.mp3",
+   "download": "audio/02-rotating-field.mp3",
+   "duration": 217.56,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/02.txt",
+   "suno_id": "56eb347b-f0c1-4961-a384-5a02c67ae6cc",
+   "suno_url": "https://suno.com/song/56eb347b-f0c1-4961-a384-5a02c67ae6cc",
+   "selection": "Machine pick: take A, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -71 dB versus -57 dB on take B). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -71 dB).",
+    "Short dips below -55 dB around 216 s (may be deliberate).",
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -34 dB RMS against a median of -20 dB, which points to a long fade-out or quiet outro."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/02-rotating-field-take-b.mp3",
+     "duration": 203.06,
+     "suno_id": "087d2dce-600d-4190-8764-cef7abb1f8e2",
+     "suno_url": "https://suno.com/song/087d2dce-600d-4190-8764-cef7abb1f8e2",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -57 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.0
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324069,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.0,
+    "lra": 8.5,
+    "source_lufs": -15.6,
+    "source_true_peak_dbtp": -0.6,
+    "gain_db": 4.5,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -71.0999984741211,
+    "last_20ms_rms_db": -65.0999984741211,
+    "body_db": -34.5,
+    "internal_silences_s": [
+     216.5
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "title": "Colorado Springs",
+   "src": "audio/03-colorado-springs.mp3",
+   "download": "audio/03-colorado-springs.mp3",
+   "duration": 232.9,
+   "note": "Machine pick, take B of A/B/X1/X2/X3",
+   "lyrics_file": "lyrics/03.txt",
+   "suno_id": "f1452381-23af-4ec1-a9ef-2f7993781851",
+   "suno_url": "https://suno.com/song/f1452381-23af-4ec1-a9ef-2f7993781851",
+   "selection": "Machine pick: take B, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -78 dB versus -70 dB on take A; -42 dB on take X1; -42 dB on take X2; -44 dB on take X3). Takes A, X1, X2 and X3 are the alternates.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -78 dB).",
+    "Short dips below -55 dB around 232 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/03-colorado-springs-take-a.mp3",
+     "duration": 220.03,
+     "suno_id": "cf57f441-393d-468e-b091-dd9112028b42",
+     "suno_url": "https://suno.com/song/cf57f441-393d-468e-b091-dd9112028b42",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -70 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.2
+    },
+    {
+     "label": "Other take (X1)",
+     "src": "audio/alt/03-colorado-springs-take-x1.mp3",
+     "duration": 228.0,
+     "suno_id": "0066876a-9fb7-4c35-b93d-9f4e072c63fa",
+     "suno_url": "https://suno.com/song/0066876a-9fb7-4c35-b93d-9f4e072c63fa",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -42 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.0
+    },
+    {
+     "label": "Other take (X2)",
+     "src": "audio/alt/03-colorado-springs-take-x2.mp3",
+     "duration": 111.98,
+     "suno_id": "e1bc742a-d7c9-495a-94f2-c3e4758facc3",
+     "suno_url": "https://suno.com/song/e1bc742a-d7c9-495a-94f2-c3e4758facc3",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -42 dB, not cut off)",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.2
+    },
+    {
+     "label": "Other take (X3)",
+     "src": "audio/alt/03-colorado-springs-take-x3.mp3",
+     "duration": 110.93,
+     "suno_id": "886b5680-ee4f-4f95-b28b-38ece4c32d57",
+     "suno_url": "https://suno.com/song/886b5680-ee4f-4f95-b28b-38ece4c32d57",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -44 dB, not cut off)",
+     "loudness_lufs": -11.5,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323801,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.2,
+    "lra": 4.7,
+    "source_lufs": -15.9,
+    "source_true_peak_dbtp": -2.1,
+    "gain_db": 4.7,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -77.9000015258789,
+    "last_20ms_rms_db": -69.5,
+    "body_db": -17.899999618530273,
+    "internal_silences_s": [
+     231.5,
+     231.6,
+     231.7,
+     231.8
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "title": "Pigeon Interlude",
+   "src": "audio/04-pigeon-interlude.mp3",
+   "download": "audio/04-pigeon-interlude.mp3",
+   "duration": 104.4,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/04.txt",
+   "suno_id": "7763842a-02bd-4a84-8df2-d4e785481b14",
+   "suno_url": "https://suno.com/song/7763842a-02bd-4a84-8df2-d4e785481b14",
+   "selection": "Machine pick: take B, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -120 dB versus -49 dB on take A). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -120 dB).",
+    "The last seconds of the source (measured from 6 s to 1 s before the end) are much quieter than the same stretch on most of the album: about -33 dB RMS against a median of -20 dB, which points to a long fade-out or quiet outro."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/04-pigeon-interlude-take-a.mp3",
+     "duration": 105.7,
+     "suno_id": "07fbf110-f912-49d0-a40c-110f7387deae",
+     "suno_url": "https://suno.com/song/07fbf110-f912-49d0-a40c-110f7387deae",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -49 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.4
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 328480,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.4,
+    "lra": 7.2,
+    "source_lufs": -17.1,
+    "source_true_peak_dbtp": -2.1,
+    "gain_db": 5.6,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -119.69999694824219,
+    "last_20ms_rms_db": -110.0999984741211,
+    "body_db": -32.900001525878906,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 5,
+   "title": "Rotating Field (Reprise, Other Voice)",
+   "src": "audio/05-rotating-field-reprise-other-voice.mp3",
+   "download": "audio/05-rotating-field-reprise-other-voice.mp3",
+   "duration": 196.06,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/05.txt",
+   "suno_id": "50c55d15-7dea-4cef-a8de-a429cccd7e58",
+   "suno_url": "https://suno.com/song/50c55d15-7dea-4cef-a8de-a429cccd7e58",
+   "selection": "Machine pick: take A, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -89 dB versus -76 dB on take B). Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -89 dB)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/05-rotating-field-reprise-other-voice-take-b.mp3",
+     "duration": 205.44,
+     "suno_id": "90770847-831b-4be5-a0a3-a9b0ef5f2fd7",
+     "suno_url": "https://suno.com/song/90770847-831b-4be5-a0a3-a9b0ef5f2fd7",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -76 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.2
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324516,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.2,
+    "lra": 8.8,
+    "source_lufs": -16.2,
+    "source_true_peak_dbtp": -0.2,
+    "gain_db": 5.3,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -89.0999984741211,
+    "last_20ms_rms_db": -79.4000015258789,
+    "body_db": -27.0,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 6,
+   "title": "Wardenclyffe",
+   "src": "audio/06-wardenclyffe.mp3",
+   "download": "audio/06-wardenclyffe.mp3",
+   "duration": 210.89,
+   "note": "Machine pick, take X2 of P/X1/X2/X3",
+   "lyrics_file": "lyrics/06.txt",
+   "suno_id": "9f3e4cb1-113e-49c0-b631-529a3c613896",
+   "suno_url": "https://suno.com/song/9f3e4cb1-113e-49c0-b631-529a3c613896",
+   "selection": "Machine pick: take X2, because the preferred take (P, the FINAL join) ends on a bed at about -19 dB and is cut off, so it was not preferred. Take X2 was then picked because its ending is cleaner: it ends quietly (last 250 ms at about -82 dB, not cut off), while take P ends on a bed at about -19 dB and is cut off; take X3 ends on a bed at about -20 dB and then cuts to digital silence. All remaining endings are of the same kind, and this one is quieter (last 250 ms at -82 dB versus -39 dB on take X1). Takes P, X1 and X3 are the alternates.",
+   "selection_rule": "machine pick",
+   "winner_take": "X2",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -82 dB).",
+    "Short dips below -55 dB around 167 s (may be deliberate)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (P)",
+     "src": "audio/alt/06-wardenclyffe-take-p.mp3",
+     "duration": 240.6,
+     "suno_id": "1759cc62-6874-4575-9f63-53fc20a55cae",
+     "suno_url": "https://suno.com/song/1759cc62-6874-4575-9f63-53fc20a55cae",
+     "description": "another take of the same song; ends on a bed at about -19 dB and is cut off",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.1
+    },
+    {
+     "label": "Other take (X1)",
+     "src": "audio/alt/06-wardenclyffe-take-x1.mp3",
+     "duration": 210.94,
+     "suno_id": "f8334abb-840c-46e3-91a0-c17d9b933d6a",
+     "suno_url": "https://suno.com/song/f8334abb-840c-46e3-91a0-c17d9b933d6a",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -39 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.0
+    },
+    {
+     "label": "Other take (X3)",
+     "src": "audio/alt/06-wardenclyffe-take-x3.mp3",
+     "duration": 351.6,
+     "suno_id": "0bdcf231-8fb2-4234-bd13-268d0002ef92",
+     "suno_url": "https://suno.com/song/0bdcf231-8fb2-4234-bd13-268d0002ef92",
+     "description": "another take of the same song; ends on a bed at about -20 dB and then cuts to digital silence",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.1
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324198,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.4,
+    "lra": 5.5,
+    "source_lufs": -15.7,
+    "source_true_peak_dbtp": -1.6,
+    "gain_db": 4.5,
+    "limiter_ceiling_db": -1.7
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -82.0,
+    "last_20ms_rms_db": -72.5999984741211,
+    "body_db": -13.600000381469727,
+    "internal_silences_s": [
+     166.8,
+     166.9
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "title": "The Room at the New Yorker",
+   "src": "audio/07-the-room-at-the-new-yorker.mp3",
+   "download": "audio/07-the-room-at-the-new-yorker.mp3",
+   "duration": 208.82,
+   "note": "Machine pick, take A of A/B",
+   "lyrics_file": "lyrics/07.txt",
+   "suno_id": "8b098027-a064-4baa-bec0-7b15f3ae3569",
+   "suno_url": "https://suno.com/song/8b098027-a064-4baa-bec0-7b15f3ae3569",
+   "selection": "Machine pick: take A, because the remaining takes tie on clipping and ending (last 250 ms at A -55 dB, B -54 dB), so the default, take A, was kept. Take B is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "A",
+   "liked": false,
+   "flags": [
+    "Wide loudness range in the source (LRA 12.4 LU)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (B)",
+     "src": "audio/alt/07-the-room-at-the-new-yorker-take-b.mp3",
+     "duration": 223.22,
+     "suno_id": "4e5274e8-fa03-4a37-856c-a068a7af66ed",
+     "suno_url": "https://suno.com/song/4e5274e8-fa03-4a37-856c-a068a7af66ed",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -54 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.3
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 324240,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.6,
+    "true_peak_dbtp": -1.4,
+    "lra": 11.3,
+    "source_lufs": -19.6,
+    "source_true_peak_dbtp": -3.1,
+    "gain_db": 8.6,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -55.20000076293945,
+    "last_20ms_rms_db": -53.400001525878906,
+    "body_db": -24.799999237060547,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 8,
+   "title": "Death Ray (Instrumental)",
+   "src": "audio/08-death-ray-instrumental.mp3",
+   "download": "audio/08-death-ray-instrumental.mp3",
+   "duration": 229.03,
+   "note": "Machine pick, take B of A/B",
+   "lyrics_file": "lyrics/08.txt",
+   "suno_id": "cc0f4385-8d5a-4966-b0b4-5444a203b8cb",
+   "suno_url": "https://suno.com/song/cc0f4385-8d5a-4966-b0b4-5444a203b8cb",
+   "selection": "Machine pick: take B, because all remaining endings are of the same kind, and this one is quieter (last 250 ms at -66 dB versus -59 dB on take A). Take A is the alternate.",
+   "selection_rule": "machine pick",
+   "winner_take": "B",
+   "liked": false,
+   "flags": [],
+   "alternates": [
+    {
+     "label": "Other take (A)",
+     "src": "audio/alt/08-death-ray-instrumental-take-a.mp3",
+     "duration": 232.18,
+     "suno_id": "2a6e2152-0319-4e6c-8fd5-3669aa585b52",
+     "suno_url": "https://suno.com/song/2a6e2152-0319-4e6c-8fd5-3669aa585b52",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -59 dB, not cut off)",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.2
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323865,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.5,
+    "true_peak_dbtp": -1.3,
+    "lra": 6.4,
+    "source_lufs": -14.3,
+    "source_true_peak_dbtp": -1.3,
+    "gain_db": 2.8,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -65.5999984741211,
+    "last_20ms_rms_db": -70.0999984741211,
+    "body_db": -14.399999618530273,
+    "internal_silences_s": []
+   }
+  },
+  {
+   "n": 9,
+   "title": "Everything He Saw",
+   "src": "audio/09-everything-he-saw.mp3",
+   "download": "audio/09-everything-he-saw.mp3",
+   "duration": 244.25,
+   "note": "Preferred take, take P of P/X1/X2",
+   "lyrics_file": "lyrics/09.txt",
+   "suno_id": "e35a6ff2-aa71-4bbb-bfd7-c1473e3d7734",
+   "suno_url": "https://suno.com/song/e35a6ff2-aa71-4bbb-bfd7-c1473e3d7734",
+   "selection": "Preferred take: take P, because it is the preferred take (the FINAL join). It does not clip and does not end cut off on a bed, so it was preferred. Takes X1 and X2 are the alternates.",
+   "selection_rule": "preferred take",
+   "winner_take": "P",
+   "liked": false,
+   "flags": [
+    "Music stops about 0.25 s before the end of the file, leaving a short near-silent tail (the last 250 ms measures -70 dB)."
+   ],
+   "alternates": [
+    {
+     "label": "Other take (X1)",
+     "src": "audio/alt/09-everything-he-saw-take-x1.mp3",
+     "duration": 194.26,
+     "suno_id": "e6afba19-1973-4709-a390-dce838408d3f",
+     "suno_url": "https://suno.com/song/e6afba19-1973-4709-a390-dce838408d3f",
+     "description": "another take of the same song; ends quietly (last 250 ms at about -37 dB, not cut off)",
+     "loudness_lufs": -11.7,
+     "true_peak_dbtp": -1.0
+    },
+    {
+     "label": "Other take (X2)",
+     "src": "audio/alt/09-everything-he-saw-take-x2.mp3",
+     "duration": 228.1,
+     "suno_id": "e61f1027-7df8-477c-8ecb-137281089234",
+     "suno_url": "https://suno.com/song/e61f1027-7df8-477c-8ecb-137281089234",
+     "description": "another take of the same song; ends on a bed at about -27 dB and is cut off",
+     "loudness_lufs": -11.6,
+     "true_peak_dbtp": -1.4
+    }
+   ],
+   "audio": {
+    "codec": "mp3",
+    "bit_rate": 323624,
+    "sample_rate": "48000",
+    "channels": 2,
+    "loudness_lufs": -11.7,
+    "true_peak_dbtp": -1.1,
+    "lra": 5.7,
+    "source_lufs": -15.1,
+    "source_true_peak_dbtp": -1.5,
+    "gain_db": 3.6,
+    "limiter_ceiling_db": -1.4
+   },
+   "machine_check": {
+    "samples_at_full_scale": 0,
+    "clip_runs": 0,
+    "last_250ms_db": -70.30000305175781,
+    "last_20ms_rms_db": -65.9000015258789,
+    "body_db": -16.0,
+    "internal_silences_s": []
+   }
+  }
+ ]
+}
